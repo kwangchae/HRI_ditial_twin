@@ -149,9 +149,9 @@ namespace TMPro.Examples
                     destinationVertices[vertexIndex + 2] += offset;
                     destinationVertices[vertexIndex + 3] += offset;
 
-                    // Restore Source UVS which have been modified by the sorting
-                    Vector4[] sourceUVs0 = cachedMeshInfoVertexData[materialIndex].uvs0;
-                    Vector4[] destinationUVs0 = textInfo.meshInfo[materialIndex].uvs0;
+                    // Restore Source UVs which may be Vector2[] or Vector4[] depending on TMP version
+                    var sourceUVs0 = cachedMeshInfoVertexData[materialIndex].uvs0;
+                    var destinationUVs0 = textInfo.meshInfo[materialIndex].uvs0;
 
                     destinationUVs0[vertexIndex + 0] = sourceUVs0[vertexIndex + 0];
                     destinationUVs0[vertexIndex + 1] = sourceUVs0[vertexIndex + 1];
@@ -178,7 +178,8 @@ namespace TMPro.Examples
 
                     // Updated modified vertex attributes
                     textInfo.meshInfo[i].mesh.vertices = textInfo.meshInfo[i].vertices;
-                    textInfo.meshInfo[i].mesh.SetUVs(0, textInfo.meshInfo[i].uvs0);
+                    // In newer TMP versions, uvs0 can be Vector4[]. Use SetUVs to handle both Vector2/Vector4.
+                    textInfo.meshInfo[i].mesh.SetUVs(0, textInfo.meshInfo[i].uvs0.ToList());
                     textInfo.meshInfo[i].mesh.colors32 = textInfo.meshInfo[i].colors32;
 
                     m_TextComponent.UpdateGeometry(textInfo.meshInfo[i].mesh, i);

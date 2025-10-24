@@ -29,7 +29,7 @@ namespace Tests.Support
                 go.transform.position = position;
                 var rb = go.AddComponent<Rigidbody>();
                 rb.useGravity = true;
-                rb.drag = drag;
+                rb.linearDamping = drag;
                 if (initialVelocity.HasValue)
                 {
                     // Use linearVelocity if available in this Unity version; otherwise fallback to velocity
@@ -41,7 +41,7 @@ namespace Tests.Support
                     }
                     else
                     {
-                        rb.velocity = initialVelocity.Value;
+                        rb.linearVelocity = initialVelocity.Value;
                     }
                 }
                 return go;

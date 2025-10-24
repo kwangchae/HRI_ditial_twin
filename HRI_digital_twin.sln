@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EditMode", "EditMode.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{3619FA47-4365-CCC1-E296-CE740D5385FD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Robotics.PickAndPlace", "Unity.Robotics.PickAndPlace.csproj", "{C5FF0CEE-BA11-AA5E-91D6-C84543860B5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlayMode", "PlayMode.csproj", "{DFC4558B-60B0-B490-115C-637429926B32}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -25,6 +29,14 @@ Global
 		{3619FA47-4365-CCC1-E296-CE740D5385FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3619FA47-4365-CCC1-E296-CE740D5385FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3619FA47-4365-CCC1-E296-CE740D5385FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5FF0CEE-BA11-AA5E-91D6-C84543860B5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5FF0CEE-BA11-AA5E-91D6-C84543860B5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5FF0CEE-BA11-AA5E-91D6-C84543860B5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5FF0CEE-BA11-AA5E-91D6-C84543860B5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFC4558B-60B0-B490-115C-637429926B32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFC4558B-60B0-B490-115C-637429926B32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFC4558B-60B0-B490-115C-637429926B32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFC4558B-60B0-B490-115C-637429926B32}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

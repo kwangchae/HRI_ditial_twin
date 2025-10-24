@@ -490,17 +490,17 @@ namespace TMPro.Examples
             dst_colors[vertexIndex + 3] = src_colors[vertexIndex + 3];
 
             // Restore UV0S
-            // UVS0
-            Vector4[] src_uv0s = m_cachedMeshInfoVertexData[materialIndex].uvs0;
-            Vector4[] dst_uv0s = m_TextMeshPro.textInfo.meshInfo[materialIndex].uvs0;
+            // UVS0 (TMP may use Vector2[] or Vector4[])
+            var src_uv0s = m_cachedMeshInfoVertexData[materialIndex].uvs0;
+            var dst_uv0s = m_TextMeshPro.textInfo.meshInfo[materialIndex].uvs0;
             dst_uv0s[vertexIndex + 0] = src_uv0s[vertexIndex + 0];
             dst_uv0s[vertexIndex + 1] = src_uv0s[vertexIndex + 1];
             dst_uv0s[vertexIndex + 2] = src_uv0s[vertexIndex + 2];
             dst_uv0s[vertexIndex + 3] = src_uv0s[vertexIndex + 3];
 
-            // UVS2
-            Vector2[] src_uv2s = m_cachedMeshInfoVertexData[materialIndex].uvs2;
-            Vector2[] dst_uv2s = m_TextMeshPro.textInfo.meshInfo[materialIndex].uvs2;
+            // UVS2 (TMP 4.x+ uses Vector4[])
+            var src_uv2s = m_cachedMeshInfoVertexData[materialIndex].uvs2;
+            var dst_uv2s = m_TextMeshPro.textInfo.meshInfo[materialIndex].uvs2;
             dst_uv2s[vertexIndex + 0] = src_uv2s[vertexIndex + 0];
             dst_uv2s[vertexIndex + 1] = src_uv2s[vertexIndex + 1];
             dst_uv2s[vertexIndex + 2] = src_uv2s[vertexIndex + 2];
