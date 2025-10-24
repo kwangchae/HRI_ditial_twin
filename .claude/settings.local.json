@@ -1,7 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(find:*)"
+      "Bash(find:*)",
+      "Read(//c/Users/user/Documents/GitHub/Unity-Robotics-Hub/tutorials/pick_and_place/PickAndPlaceProject/Assets/Prefabs/**)",
+      "Read(//c/Users/user/Documents/GitHub/Unity-Robotics-Hub/tutorials/pick_and_place/PickAndPlaceProject/Assets/Scenes/**)",
+      "Read(//c/Users/user/Documents/GitHub/Unity-Robotics-Hub/tutorials/pick_and_place/PickAndPlaceProject/Assets/**)",
+      "Bash(tree:*)",
+      "Bash(awk:*)",
+      "Bash(while read dir)",
+      "Bash(do:*)",
+      "Bash(ls:*)",
+      "Bash(done)"
     ],
     "deny": [],
     "ask": []
