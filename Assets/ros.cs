@@ -1,14 +1,14 @@
 using UnityEngine;
 using Unity.Robotics.ROSTCPConnector;
 using RosMessageTypes.Sensor; // JointStateMsg
-using Unity.Robotics.UrdfImporter.Control;  // ¡ç ÀÌ ÁÙ Ãß°¡!
+using Unity.Robotics.UrdfImporter.Control;  // ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ ï¿½ß°ï¿½!
 
 public class ros : MonoBehaviour
 {
     public string topic = "/joint_states";
     float lastPrint;
     public Controller ctrl;
-    // ¹è¿­·Î º¸°üÇÒ ¼ö ÀÖµµ·Ï ÇÊµå Ãß°¡
+    // ï¿½è¿­ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½Öµï¿½ï¿½ï¿½ ï¿½Êµï¿½ ï¿½ß°ï¿½
     public float[] jointPositions;
 
     void Start()
@@ -25,19 +25,19 @@ public class ros : MonoBehaviour
 
     void OnJS(JointStateMsg msg)
     {
-        // °ª °»½Å
+        // ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
         int n = Mathf.Min(msg.name.Length, msg.position.Length);
         jointPositions = new float[n];
         for (int i = 0; i < n; i++)
             jointPositions[i] = (float)msg.position[i];
 
-        ctrl.MoveToTargets(jointPositions);
+        //ctrl.MoveToTargets(jointPositions);
 
-        // ³Ê¹« ÀÚÁÖ ÂïÈ÷¸é ºÎ´ãµÇ´Ï 0.2s¸¶´Ù Ãâ·Â
+        // ï¿½Ê¹ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Î´ï¿½Ç´ï¿½ 0.2sï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½
         if (Time.realtimeSinceStartup - lastPrint < 0.2f) return;
         lastPrint = Time.realtimeSinceStartup;
 
-        // µð¹ö±× Ãâ·Â
+        // ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½
         System.Text.StringBuilder sb = new();
         for (int i = 0; i < n; i++)
         {
